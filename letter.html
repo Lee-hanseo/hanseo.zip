@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>한서.zip | 한서에게.txt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+
+  <!-- 모든 페이지에 같은 메뉴를 사용합니다. -->
+  <header>
+    <h1><a href="index.html">한서.zip</a></h1>
+    <button id="hamburger">☰ 메뉴</button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">한서.exe</a></li>
+        <li><a href="dance.html">비밀폴더</a></li>
+        <li><a class="current" href="letter.html">한서에게.txt</a></li>
+        <li><button id="darkBtn">🌙 화면 모드</button></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero"><p>ARCHIVE 03 / LETTER</p><h2>한서에게.txt</h2><p>우리 조금 더 친해져 볼까요?</p></section>
+    <section class="card"><h2>친해지는 공략집</h2><ol><li>먼저 반갑게 인사해주기🖐️</li><li>서로의 관심사에 대한 이야기 나누기 (뭐든 좋아요 ..!)</li><li>칭찬은 고래도 춤추게 한다. 무조건적인 칭찬 부탁드립니다 &gt;&lt;</li></ol></section>
+    <section class="card"><h2>롤링페이퍼</h2><p><label for="guestName">닉네임</label><br><input id="guestName" type="text" placeholder="익명 가능"></p><p><label for="guestText">한마디</label><br><textarea id="guestText" rows="4" maxlength="100"></textarea><br><span id="textCount">0 / 100</span></p><h3>미리보기</h3><div class="note"><p id="preview">메시지를 입력해 주세요.</p><p id="previewName">From. 익명</p></div><button id="sendBtn">메시지 남기기</button><p>현재 화면에만 남으며 새로고침하면 사라집니다.</p><div id="notes" class="note"></div></section>
+  </main>
+  <footer>
+    <p>© 2026 한서.zip</p>
+    <!-- 배포 후 아래 두 주소를 실제 주소로 바꾸세요. -->
+    <a href="https://USERNAME.github.io/REPOSITORY/">배포 사이트 (수정 필요)</a> |
+    <a href="https://github.com/USERNAME/REPOSITORY">GitHub 저장소 (수정 필요)</a>
+  </footer>
+  <script src="common.js"></script>
+  <script src="letter.js"></script>
+</body>
+</html>
