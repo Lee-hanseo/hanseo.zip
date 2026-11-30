@@ -4,44 +4,77 @@
 
 /* 5~6주차: 글자, 박스 모델, flex, 배경 */
 body { margin: 0; font-family: "Pretendard", "맑은 고딕", sans-serif; font-size: 16px; color: #342b40; background-color: #faf7fc; line-height: 1.6; }
+
 header { display: flex; justify-content: space-between; align-items: center; padding: 12px 5%; background: linear-gradient(to bottom, #e6d3f5, #f4eafa); }
+
 h1 { font-size: 32px; margin: 0; }
+
 h2, h3 { color: #70429a; }
+
 a { color: #70429a; text-decoration: none; }
+
 a:hover, a.current { text-decoration: underline; }
+
 .menu { display: flex; gap: 20px; align-items: center; list-style: none; padding: 0; }
+
 main { width: 88%; max-width: 960px; margin: 24px auto; }
+
 .hero { background-color: #eee0f7; padding: 24px; border-radius: 14px; margin-bottom: 20px; }
+
 .hero h2 { font-size: 34px; margin: 8px 0; }
+
 .cards { display: flex; flex-wrap: wrap; gap: 16px; }
+
 .card { flex: 1 1 200px; padding: 18px; border: 1px solid #d7c3e5; background-color: white; border-radius: 12px; margin-bottom: 16px; }
+
 .profile { width: 100%; max-width: 240px; }
+
 button { padding: 8px 16px; font-family: inherit; border: 1px solid #bda0d5; border-radius: 8px; background-color: white; cursor: pointer; }
+
 input, textarea { width: 85%; padding: 8px; font-family: inherit; border: 1px solid #bda0d5; }
 .note { background-color: #fff0cb; color: #44372d; padding: 12px; margin: 12px 0; border-radius: 8px; }
+
 footer { text-align: center; border-top: 1px dashed #bda0d5; padding: 16px; margin-top: 24px; }
 /* 춤 페이지의 고유 색상 */
+
 body.dance { background-color: #171113; color: #f7e8e8; }
+
 .dance header { background: linear-gradient(to bottom, #a62b35, #281419); }
+
 .dance h1 a, .dance a, .dance h2, .dance h3 { color: #ffb1b6; }
+
 .dance .card, .dance .hero { background-color: #302024; border-color: #88404a; }
 /* 10~11주차: 다크모드 */
+
 body.dark { background-color: #222; color: #eee; }
+
 .dark header, .dark .card, .dark .hero { background: #333; }
+
 .dark h1 a, .dark h2, .dark h3, .dark a { color: #e3c8ff; }
 /* 춤 페이지는 기본이 어두우므로 버튼을 누르면 밝은 화면 */
+
 body.dance.dark { background-color: #fff5f5; color: #342126; }
+
 .dance.dark header, .dance.dark .card, .dance.dark .hero { background: #f5d9dc; }
+
 .dance.dark h1 a, .dance.dark h2, .dance.dark h3, .dance.dark a { color: #922b39; }
+
 #bigPhoto { display: block; width: 100%; max-width: 640px; }
+
 .thumb { width: 100px; margin-right: 8px; cursor: pointer; border: 2px solid #bda0d5; }
 /* 추가 문법: fixed는 화면 전체에 로딩창을 고정합니다. */
+
 #loading { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 10; background-color: #eee0f7; display: flex; align-items: center; justify-content: center; }
+
 .loadbox { width: 75%; max-width: 360px; text-align: center; background-color: white; padding: 24px; border-radius: 14px; }
+
 .track { height: 16px; background-color: #e6d3f5; }
+
 #bar { width: 0%; height: 16px; background-color: #70429a; }
 /* 11주차: 모바일 햄버거 메뉴 */
+
 #hamburger { display: none; }
+
 @media (max-width: 700px) {
   header { flex-wrap: wrap; }
   #hamburger { display: block; }
@@ -52,15 +85,32 @@ body.dance.dark { background-color: #fff5f5; color: #342126; }
 
 /* 글꼴 디자인: 5주차 글자 스타일 응용 */
 h1 { font-family: "Space Grotesk", "Pretendard", sans-serif; font-weight: 700; letter-spacing: -1px; }
+
 h2, h3 { font-weight: 700; letter-spacing: -0.6px; }
+
 .hero h2 { font-size: 38px; font-weight: 800; letter-spacing: -1.2px; }
+
 .menu { font-weight: 600; }
+
 button, input, textarea { font-size: 15px; }
+
 .hero p:first-child, #percent { font-family: "Space Mono", monospace; font-size: 13px; letter-spacing: 1px; }
+
 .dance .hero h2 { font-family: "Bebas Neue", "Pretendard", sans-serif; font-size: 56px; font-weight: 400; letter-spacing: 2px; line-height: 1.1; }
 .note { font-family: "Gowun Dodum", "Pretendard", sans-serif; font-size: 17px; }
 .loadbox h2 { font-family: "Space Grotesk", "Pretendard", sans-serif; font-size: 30px; }
 @media (max-width: 700px) {
   .hero h2 { font-size: 30px; }
   .dance .hero h2 { font-size: 42px; }
+}
+
+/* 대표 영상: 화면 너비에 맞춰 16:9 비율 유지 */
+.dance iframe {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  border: 0;
 }
